@@ -608,10 +608,99 @@ h2 {
   font-size: 1.02rem;
 }
 
-.early-access-cta {
+.early-access-form {
+  position: relative;
   margin-top: 1.5rem;
+  max-width: 38rem;
+}
+
+.early-access-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+.early-access-field label {
+  display: block;
+  margin: 0 0 0.35rem;
+  color: var(--silver);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.early-access-field input {
+  display: block;
+  width: 100%;
+  padding: 0.8rem 0.95rem;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 0.5rem;
+  background: rgba(10, 22, 40, 0.55);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.4;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.early-access-field input::placeholder {
+  color: var(--silver-dim);
+  opacity: 1;
+}
+
+.early-access-field input:hover {
+  border-color: rgba(232, 238, 244, 0.45);
+}
+
+.early-access-field input:focus {
+  outline: 2px solid var(--red-bright);
+  outline-offset: 2px;
+  border-color: rgba(208, 39, 63, 0.75);
+}
+
+.early-access-honey {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.early-access-cta {
+  margin-top: 1.15rem;
   white-space: normal;
   text-align: center;
+  cursor: pointer;
+}
+
+button.btn {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.btn:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+.early-access-status {
+  margin: 0.85rem 0 0;
+  color: var(--silver);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.early-access-status.is-success {
+  color: var(--white);
+}
+
+.early-access-status.is-error {
+  color: #f3c4cb;
 }
 
 .early-access-note {
@@ -619,6 +708,18 @@ h2 {
   color: var(--silver-dim);
   font-size: 0.88rem;
   font-style: italic;
+}
+
+.early-access-direct {
+  margin: 0.45rem 0 0;
+  color: var(--silver-dim);
+  font-size: 0.84rem;
+}
+
+.early-access-direct a {
+  color: var(--muted);
+  text-decoration-color: var(--red-bright);
+  white-space: nowrap;
 }
 
 /* Rates */
@@ -958,6 +1059,14 @@ h2 {
     padding: 1.85rem 1.85rem 1.75rem;
   }
 
+  .early-access-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .early-access-field-full {
+    grid-column: 1 / -1;
+  }
+
   .rate-grid {
     grid-template-columns: 1fr 1fr;
     gap: 1.15rem;
@@ -1051,6 +1160,19 @@ h2 {
 
   .early-access-cta {
     width: 100%;
+  }
+
+  .early-access-field input {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .early-access-field input::placeholder {
+    font-size: 0.74rem;
+  }
+
+  .early-access-direct {
+    line-height: 1.55;
   }
 }
 

@@ -267,8 +267,31 @@
           <p class="early-access-badge">COMING SOON · FOUNDING CLIENT EARLY ACCESS</p>
           <h2 id="early-access-title">Never Miss Another Customer to Voicemail.</h2>
           <p class="early-access-copy">AI video ads get your phone ringing—now we're adding 24/7 AI Phone Answering &amp; Missed-Call Text-Back built for busy local businesses, including home-service trades (plumbing, HVAC, roofing, electrical, restoration), salons, barbershops, and auto shops. When your hands are full with a client, on a job site, or off the clock, your virtual receptionist answers in your business's name, captures details or books appointments, texts missed callers back instantly, and routes urgent calls to you—without changing the phone number on your signage, trucks, or Google listing.</p>
-          <a class="btn btn-primary early-access-cta" href="mailto:lipford.michael@gmail.com?subject=AI%20Phone%20Answering%20-%20Founding%20Client%20Early%20Access">Join the Early Access List</a>
+          <form class="early-access-form" id="early-access-form" action="https://formsubmit.co/lipford.michael@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="AI Phone Answering - Founding Client Early Access">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <label class="early-access-honey" for="early-access-honey">Leave this field empty</label>
+            <input class="early-access-honey" id="early-access-honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+            <div class="early-access-fields">
+              <div class="early-access-field">
+                <label for="early-access-name">Your Name</label>
+                <input id="early-access-name" type="text" name="name" required autocomplete="name">
+              </div>
+              <div class="early-access-field">
+                <label for="early-access-business">Business Name</label>
+                <input id="early-access-business" type="text" name="business" required autocomplete="organization">
+              </div>
+              <div class="early-access-field early-access-field-full">
+                <label for="early-access-contact">Phone or Email</label>
+                <input id="early-access-contact" type="text" name="contact" required placeholder="(609) 555-0199 or you@company.com" autocomplete="tel">
+              </div>
+            </div>
+            <button class="btn btn-primary early-access-cta" type="submit">Join the Early Access List</button>
+            <p class="early-access-status" id="early-access-status" role="status" aria-live="polite" hidden></p>
+          </form>
           <p class="early-access-note">Opening 5 founding-client spots at a discounted launch rate.</p>
+          <p class="early-access-direct">Prefer to reach out directly? Text <a href="sms:+16098130137">609-813-0137</a> or email <a href="mailto:lipford.michael@gmail.com">lipford.michael@gmail.com</a>.</p>
         </div>
       </div>
     </section>
@@ -417,5 +440,6 @@
       </ul>
     </div>
   </footer>
+  <script src="early-access.js" defer></script>
 </body>
 </html>

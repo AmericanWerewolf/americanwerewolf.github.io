@@ -569,6 +569,58 @@ h2 {
   letter-spacing: 0;
 }
 
+/* Coming soon: founding-client early access */
+
+.early-access-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(180, 28, 52, 0.16) 0%, var(--navy-soft) 42%);
+  border: 1px solid rgba(208, 39, 63, 0.55);
+  border-radius: 0.6rem;
+  padding: 1.55rem 1.35rem 1.5rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.early-access-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--red-bright);
+}
+
+.early-access-badge {
+  margin: 0 0 0.85rem;
+  color: var(--white);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1.45;
+}
+
+.early-access-copy {
+  max-width: 46rem;
+  margin: 1rem 0 0;
+  color: var(--silver);
+  font-size: 1.02rem;
+}
+
+.early-access-cta {
+  margin-top: 1.5rem;
+  white-space: normal;
+  text-align: center;
+}
+
+.early-access-note {
+  margin: 0.9rem 0 0;
+  color: var(--silver-dim);
+  font-size: 0.88rem;
+  font-style: italic;
+}
+
 /* Rates */
 
 .rate-grid {
@@ -902,6 +954,10 @@ h2 {
     gap: 1.15rem;
   }
 
+  .early-access-card {
+    padding: 1.85rem 1.85rem 1.75rem;
+  }
+
   .rate-grid {
     grid-template-columns: 1fr 1fr;
     gap: 1.15rem;
@@ -991,6 +1047,10 @@ h2 {
 
   .kicker {
     justify-content: flex-start;
+  }
+
+  .early-access-cta {
+    width: 100%;
   }
 }
 

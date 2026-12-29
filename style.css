@@ -1787,7 +1787,10 @@ button.btn {
 }
 
 .carousel-slide .phone {
-  width: min(100%, 18.5rem);
+  height: min(62vh, 32rem);
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: 9 / 16;
 }
 
 .carousel-slide .phone video {

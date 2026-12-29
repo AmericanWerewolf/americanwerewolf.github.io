@@ -172,7 +172,8 @@ a:hover {
   text-transform: uppercase;
 }
 
-.nav a:hover {
+.nav a:hover,
+.nav a[aria-current="page"] {
   color: var(--white);
 }
 
@@ -722,7 +723,7 @@ button.btn {
   white-space: nowrap;
 }
 
-/* Phone service launch rates inside Early Access */
+/* Phone service launch rates */
 
 .phone-rates {
   margin-top: 1.6rem;
@@ -982,6 +983,62 @@ button.btn {
   color: var(--silver-dim);
   font-size: 0.88rem;
   line-height: 1.5;
+}
+
+.rate-agreement {
+  margin: 0.95rem 0 0;
+  color: var(--silver);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.rate-agreement a {
+  color: var(--white);
+}
+
+/* Homepage pricing teaser */
+
+.pricing-teaser-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.pricing-teaser .lede {
+  max-width: 42rem;
+}
+
+.pricing-teaser .btn {
+  margin-top: 1.5rem;
+}
+
+/* Pricing page */
+
+.pricing-page h1 {
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3.4vw, 2.35rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.phone-pricing {
+  background: var(--navy-raised);
+}
+
+.phone-pricing .phone-rates {
+  margin-top: 1.75rem;
+}
+
+.phone-pricing-cta {
+  margin: 1.6rem 0 0;
+}
+
+.phone-pricing-cta .btn {
+  white-space: normal;
+  text-align: center;
 }
 
 .rate-addon-pay li + li {
@@ -1367,6 +1424,11 @@ button.btn {
 
   .early-access-direct {
     line-height: 1.55;
+  }
+
+  .pricing-teaser .btn,
+  .phone-pricing-cta .btn {
+    width: 100%;
   }
 }
 

@@ -973,6 +973,17 @@ button.btn {
   font-size: 0.92rem;
 }
 
+.rate-addon-pay span {
+  min-width: 0;
+}
+
+.rate-addon-note {
+  margin: 0.75rem 0 0;
+  color: var(--silver-dim);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
 .rate-addon-pay li + li {
   margin-top: 0;
 }

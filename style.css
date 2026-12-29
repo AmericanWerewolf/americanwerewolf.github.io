@@ -1024,14 +1024,6 @@ button.btn {
   line-height: 1.2;
 }
 
-.pricing-hero {
-  padding-bottom: 2.5rem;
-}
-
-.pricing-hero .lede {
-  max-width: 42rem;
-}
-
 .phone-pricing {
   background: var(--navy-raised);
 }

@@ -610,7 +610,7 @@ h2 {
 
 .early-access-form {
   position: relative;
-  margin-top: 1.5rem;
+  margin-top: 1.6rem;
   max-width: 38rem;
 }
 
@@ -720,6 +720,69 @@ button.btn {
   color: var(--muted);
   text-decoration-color: var(--red-bright);
   white-space: nowrap;
+}
+
+/* Phone service launch rates inside Early Access */
+
+.phone-rates {
+  margin-top: 1.6rem;
+}
+
+.phone-rates > h3 {
+  margin: 0;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.phone-rate-grid {
+  margin-top: 1rem;
+}
+
+.phone-rate-grid .rate-card {
+  background: var(--navy-raised);
+}
+
+.phone-rate-grid .rate-card-featured {
+  background: linear-gradient(180deg, rgba(180, 28, 52, 0.18) 0%, var(--navy-raised) 46%);
+}
+
+.phone-rate-grid .rate-badge {
+  margin: 0 0 0.55rem;
+}
+
+.phone-rate-grid .rate-card h3 {
+  font-size: 1.02rem;
+}
+
+.phone-rate-founding,
+.phone-rate-regular {
+  margin: 0.55rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.phone-rate-founding {
+  color: var(--white);
+  font-weight: 600;
+}
+
+.phone-rate-regular {
+  color: var(--silver-dim);
+}
+
+.phone-rate-grid .rate-features {
+  margin: 0.95rem 0 0;
+}
+
+.phone-rate-note {
+  margin: 0.95rem 0 0;
+  color: var(--silver-dim);
+  font-size: 0.88rem;
+  line-height: 1.5;
 }
 
 /* Rates */
@@ -1122,6 +1185,10 @@ button.btn {
     padding: 1.85rem 1.85rem 1.75rem;
   }
 
+  .phone-rate-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .early-access-fields {
     grid-template-columns: 1fr 1fr;
   }
@@ -1380,6 +1447,10 @@ button.btn {
     left: 1.35rem;
     right: 1.15rem;
     margin: 0;
+  }
+
+  .phone-rate-grid {
+    grid-template-columns: 1fr 1fr;
   }
 }
 

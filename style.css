@@ -816,7 +816,21 @@ button.btn {
 
 .rate-card .btn {
   width: 100%;
+}
+
+.rate-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
   margin-top: auto;
+}
+
+.rate-actions .btn {
+  white-space: normal;
+  letter-spacing: 0.1em;
+  padding: 0.72rem 0.7rem;
+  font-size: 0.74rem;
+  text-align: center;
 }
 
 .rate-card-featured {
@@ -875,6 +889,55 @@ button.btn {
 .rate-notes strong {
   color: var(--white);
   font-weight: 600;
+}
+
+.rate-addon-pay {
+  list-style: none;
+  margin: 1.1rem 0 0;
+  padding: 0.95rem 0 0;
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.rate-addon-pay li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0;
+  color: var(--silver);
+  font-size: 0.92rem;
+}
+
+.rate-addon-pay li + li {
+  margin-top: 0;
+}
+
+.rate-addon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-width: 3.6rem;
+  padding: 0.38rem 0.75rem;
+  border: 1.5px solid rgba(247, 248, 250, 0.7);
+  border-radius: 0.45rem;
+  background: rgba(10, 22, 40, 0.35);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.rate-addon-link:hover {
+  border-color: var(--white);
+  background: rgba(10, 22, 40, 0.6);
+  color: var(--white);
 }
 
 /* About */
@@ -1070,6 +1133,19 @@ button.btn {
   .rate-grid {
     grid-template-columns: 1fr 1fr;
     gap: 1.15rem;
+  }
+
+  .rate-addon-pay {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem 1rem;
+  }
+
+  .rate-addon-pay li {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.55rem;
+    padding: 0.15rem 0;
   }
 
   .about-grid {
